@@ -1,0 +1,203 @@
+[
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 9.1,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "price": 130000,
+    "playerImage": "https://i.ibb.co/tpNrxtT4/Shakib-Al-Hasan.webp"
+  },
+    {
+      "playerName": "Ben Stokes",
+      "playerCountry": "England",
+      "playerType": "All-Rounder",
+      "rating": 9.0,
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "Right-arm fast-medium",
+      "price": 160000,
+      "playerImage": "https://i.ibb.co/MDMr2Kc1/Ben-Stokes.png"
+    },
+    {
+      "playerName": "Kane Williamson",
+      "playerCountry": "New Zealand",
+      "playerType": "Batsman",
+      "rating": 9.2,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm offbreak",
+      "price": 130000,
+      "playerImage": "https://i.ibb.co/5XHdDzxZ/Kane-Williamson.webp"
+    },
+    {
+      "playerName": "Mitchell Starc",
+      "playerCountry": "Australia",
+      "playerType": "Bowler",
+      "rating": 9.1,
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "Left-arm fast",
+      "price": 145000,
+      "playerImage": "https://i.ibb.co/ymfPfZTR/Mitchell-Starc.avif"
+    },
+    {
+      "playerName": "Joe Root",
+      "playerCountry": "England",
+      "playerType": "Batsman",
+      "rating": 9.0,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm offbreak",
+      "price": 135000,
+      "playerImage": "https://i.ibb.co/pvHbYv1T/Joe-Root.jpg"
+    },
+    {
+      "playerName": "Steve Smith",
+      "playerCountry": "Australia",
+      "playerType": "Batsman",
+      "rating": 9.4,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm legbreak",
+      "price": 145000,
+      "playerImage": "https://i.ibb.co/4nJZNX4J/Steve-Smith.jpg"
+    },
+    {
+      "playerName": "Rohit Sharma",
+      "playerCountry": "India",
+      "playerType": "Batsman",
+      "rating": 9.1,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm offbreak",
+      "price": 140000,
+      "playerImage": "https://i.ibb.co/8nWvZh6g/Rohit-Sharma.jpg"
+    },
+    {
+      "playerName": "Jasprit Bumrah",
+      "playerCountry": "India",
+      "playerType": "Bowler",
+      "rating": 9.3,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "price": 150000,
+      "playerImage": "https://i.ibb.co/n8P6HnD7/Jasprit-Bumrah.jpg"
+    },
+    {
+      "playerName": "Shaheen Afridi",
+      "playerCountry": "Pakistan",
+      "playerType": "Bowler",
+      "rating": 9.2,
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "Left-arm fast",
+      "price": 140000,
+      "playerImage": "https://i.ibb.co/Xxz0Mfwh/Shaheen-Afridi.webp"
+    },
+    {
+      "playerName": "Hardik Pandya",
+      "playerCountry": "India",
+      "playerType": "All-Rounder",
+      "rating": 8.9,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast-medium",
+      "price": 135000,
+      "playerImage": "https://i.ibb.co/ZzLNSXdR/Hardik-Pandya.jpg"
+    },
+  
+    {
+      "playerName": "David Warner",
+      "playerCountry": "Australia",
+      "playerType": "Batsman",
+      "rating": 8.8,
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "Right-arm legbreak",
+      "price": 120000,
+      "playerImage": "https://i.ibb.co/23pTXDW1/David-Warner.webp"
+    },
+    {
+      "playerName": "Trent Boult",
+      "playerCountry": "New Zealand",
+      "playerType": "Bowler",
+      "rating": 8.9,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Left-arm fast-medium",
+      "price": 125000,
+      "playerImage": "https://i.ibb.co/20x4mKVX/Trent-Boult.jpg"
+    },
+    {
+      "playerName": "KL Rahul",
+      "playerCountry": "India",
+      "playerType": "Batsman",
+      "rating": 8.7,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm medium",
+      "price": 120000,
+      "playerImage": "https://i.ibb.co/WpYdVhqH/KL-Rahul.jpg"
+    },
+    {
+      "playerName": "Glenn Maxwell",
+      "playerCountry": "Australia",
+      "playerType": "All-Rounder",
+      "rating": 8.8,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm offbreak",
+      "price": 130000,
+      "playerImage": "https://i.ibb.co/p6tLq81n/Glenn-Maxwell.webp"
+    },
+    {
+      "playerName": "Jos Buttler",
+      "playerCountry": "England",
+      "playerType": "Batsman",
+      "rating": 9.0,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "None",
+      "price": 135000,
+      "playerImage": "https://i.ibb.co/HpknYQmz/Jos-Buttler.jpg"
+    },
+    {
+      "playerName": "Rashid Khan",
+      "playerCountry": "Afghanistan",
+      "playerType": "Bowler",
+      "rating": 9.2,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm legbreak",
+      "price": 140000,
+      "playerImage": "https://i.ibb.co/fY4zZp9m/Rashid-khan.jpg"
+    },
+    {
+      "playerName": "Quinton de Kock",
+      "playerCountry": "South Africa",
+      "playerType": "Batsman",
+      "rating": 8.9,
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "None",
+      "price": 125000,
+      "playerImage": "https://i.ibb.co/VYsSQ4Y7/Quinton-de-Kock.png"
+    },
+    {
+      "playerName": "Kagiso Rabada",
+      "playerCountry": "South Africa",
+      "playerType": "Bowler",
+      "rating": 9.1,
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "price": 140000,
+      "playerImage": "https://i.ibb.co/Y78P1VJ0/Kagiso-Rabada.jpg"
+    },
+    {
+      "playerName": "Virat Kohli",
+      "playerCountry": "India",
+      "playerType": "Batsman",
+      "rating": 9.5,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm medium",
+      "price": 150000,
+      "playerImage": "https://i.ibb.co/4Rrd0XMH/Virat-Kohli.jpg"
+    },
+    {
+      "playerName": "Babar Azam",
+      "playerCountry": "Pakistan",
+      "playerType": "Batsman",
+      "rating": 9.3,
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm offbreak",
+      "price": 140000,
+      "playerImage": "https://i.ibb.co/hJhcTZJW/Babar-Azam.png"
+    }
+  ]
